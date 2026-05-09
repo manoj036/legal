@@ -19,7 +19,7 @@ All game progress (Saga Mode levels) and settings are stored locally on your dev
 Our app is safe for children. We do not collect any personal information from children or adults.
 
 ## 5. Contact Us
-If you have any questions about this Privacy Policy, you can contact us via our support page: [SumSnap Support](https://manoj-kumar-gubba.github.io/legal/sumsnap/support)
+If you have any questions about this Privacy Policy, you can contact us via our support page: [SumSnap Support](https://manoj036.github.io/legal/sumsnap/support)
 
 ---
 *This policy was created to comply with App Store Review Guidelines.*
