@@ -1,6 +1,6 @@
-# SumSnap Support
+# NumberPlay Support
 
-Thank you for playing **SumSnap**! We are committed to providing the best mental math experience.
+Thank you for playing **NumberPlay**! We are committed to providing the best mental math experience.
 
 ## Contact Information
 If you encounter any bugs, have questions, or want to suggest new features, please reach out directly:
@@ -10,7 +10,7 @@ If you encounter any bugs, have questions, or want to suggest new features, plea
 
 ## Common Troubleshooting
 - **Game Center**: Ensure you are signed into iCloud and Game Center in your device settings to access global leaderboards.
-- **Haptics**: SumSnap uses CoreHaptics. Ensure "System Haptics" is enabled in your iPhone's **Settings > Sounds & Haptics**.
+- **Haptics**: NumberPlay uses CoreHaptics. Ensure "System Haptics" is enabled in your iPhone's **Settings > Sounds & Haptics**.
 
 ---
 *Last Updated: May 9, 2026*
