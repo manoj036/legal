@@ -10,3 +10,7 @@ This repository contains the legal and support documentation for apps developed 
 - [Privacy Policy](./skinstory/privacy.md)
 - [What Skinstory never does](./skinstory/never.md)
 - [Support Page](./skinstory/support.md)
+
+## Little Keys
+- [Privacy Policy](./littlekeys/privacy.md)
+- [Support Page](./littlekeys/support.md)
